@@ -1,14 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&text=VIRAT&fontAlignY=35&fontSize=60&desc=AI%20Builder%20%E2%80%A2%20Product%20Explorer%20%E2%80%A2%20Founder%20%40%20Kitty%20Corp&descAlignY=58&animation=fadeIn&color=gradient" alt="Virat banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&text=VIRAT&fontAlignY=35&fontSize=60&desc=Founder%20%40%20KITTY%20CORP%20%E2%80%A2%20AI%20%26%20Robotics%20Builder&descAlignY=58&animation=fadeIn&color=gradient" alt="Virat banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=800&lines=Building+AI+that+feels+alive.;Turning+weird+ideas+into+real+products.;Android+%E2%80%A2+AI+%E2%80%A2+Security+%E2%80%A2+Automation;Build.+Test.+Break.+Learn.+Rebuild." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=800&lines=Building+systems+that+move+beyond+the+screen.;Exploring+AI%2C+robotics+and+intelligent+machines.;Research.+Prototype.+Test.+Iterate.;Build+with+curiosity.+Ship+with+care." alt="Typing SVG" />
 </a>
 
 <br/>
 
-[![Kitty Corp](https://img.shields.io/badge/Kitty%20Corp-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://kittycorp.vercel.app/)
+[![KITTY CORP](https://img.shields.io/badge/KITTY%20CORP-Visit%20Website-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://thekittycorp.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-psychspy7-181717?style=for-the-badge&logo=github)](https://github.com/psychspy7)
 ![Profile views](https://komarev.com/ghpvc/?username=psychspy7&label=PROFILE+VIEWS&style=for-the-badge&color=1f6feb)
 
 </div>
@@ -17,50 +18,49 @@
 
 ## About
 
-I build things because I want to see if they can exist.
+I'm Virat Anand, Founder & CEO of **[KITTY CORP](https://thekittycorp.com/)**.
 
-My work sits around **AI companions, Android apps, private communication, backend systems, cybersecurity, automation and experimental interfaces**. Most ideas begin as a random question and end up becoming something people can actually open, test and use.
+I like turning difficult questions into things that can be researched, designed, built and tested. My current focus is on **AI, robotics, intelligent systems and the engineering behind useful products**.
 
-A lot of what I build lives under **Kitty Corp**, where I'm experimenting with useful AI products and unconventional software.
+I work across software, hardware prototypes, product architecture and experimentation. I value honest technical claims: a simulation is a simulation, a prototype is a prototype, and a feature is only complete when it has been tested.
 
-## Featured work
+## Current focus
 
-| Project | What it is | Stack |
-| --- | --- | --- ||
+| Area | Direction |
+| --- | --- |
+| **KITTY CORP** | Building the company around AI, robotics and applied research. |
+| **LISA** | Developing a unified personal AI companion and productivity system. |
+| **AgriYaan** | Exploring autonomous agricultural robotics and field intelligence. |
+| **Robotics & embedded systems** | Prototyping sensing, control, simulation and hardware integration. |
 
-| **[Kitty Corp](https://kittycorp.vercel.app/)** | Company website, product showcase, early-access requests and protected publishing tools. | Next.js · TypeScript · Supabase |
-
-
+Visit **[thekittycorp.com](https://thekittycorp.com/)** for the company's current direction and public updates.
 
 ## Toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,js,ts,react,nextjs,nodejs,supabase,firebase,cloudflare,git,github,vercel,vscode&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,supabase,cloudflare,arduino,git,github,vercel,vscode&perline=7" alt="Technologies and tools" />
 
 </div>
 
-<br/>
-
-**Things I keep exploring:** AI agents · multimodal systems · voice interfaces · Android · desktop apps · backend architecture · APIs · privacy · application security · automation · rapid prototyping
+**Things I keep exploring:** AI agents · multimodal systems · robotics · embedded systems · computer vision · voice interfaces · backend architecture · APIs · application security · automation · rapid prototyping
 
 ## How I build
 
-> Start with curiosity. Build the prototype. Find what breaks. Fix what matters. Ship a better version.
+> Start with a question. Build the smallest useful experiment. Measure what happens. Improve what matters.
 
-I learn fastest by making real things. I care about the parts that turn a cool demo into an actual product: architecture, edge cases, privacy, deployment, updates and the experience someone gets when they use it.
+I learn by making real things. I care about the details that separate a convincing demo from a dependable system: architecture, safety, edge cases, privacy, testing, deployment and maintainability.
 
 ## GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=psychspy7&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" alt="Virat's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=psychspy7&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=psychspy7&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=psychspy7&hide_border=true&background=00000000" alt="GitHub streak" />
-
+<img width="70%" src="https://streak-stats.demolab.com?user=psychspy7&hide_border=true&background=00000000" alt="GitHub contribution streak" />
 
 </div>
 
@@ -76,15 +76,11 @@ I learn fastest by making real things. I care about the parts that turn a cool d
 
 </div>
 
-## Current direction
-
-Building better versions of **KITTY AI**, **LISA**, private communication tools and experimental products under Kitty Corp while going deeper into AI systems, cybersecurity and product engineering.
-
 <div align="center">
 
-### Build. Test. Learn. Ship better.
+### Research. Build. Test. Improve.
 
-<sub>psychspy7 · Kitty Corp</sub>
+<sub>Virat Anand · psychspy7 · [KITTY CORP](https://thekittycorp.com/)</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=gradient" alt="" />
 
